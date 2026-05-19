@@ -1,5 +1,5 @@
 <p  align="center" >
-	<img src=".github/Cool_Monkey.png">
+	<img src="https://github.com/CherryServer/CherryServer/blob/master/.github/Cool_Monkey.png">
 </p>
 
 <!--  width="160" height="120" -->
