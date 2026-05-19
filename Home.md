@@ -27,6 +27,20 @@ Emerald - https://github.com/Project-Violette/Emerald
 
 ---
 
+```txt
+Проект разделен на CherryAPI, CherryServer и CherryPlugin модули.
+CherryPlugin - Базовый плагин, для простой и быстрой проверки работоспособности сервера.
+CherryAPI - Апи проекта, на подобии BukkitAPI, 
+    совмещающий в себе Minestom классы и свои методы, созданные для удобства
+CherryServer - Сам игровой сервер.
+
+По умолчанию сервер не содержит в себе ничего, кроме минимально необходимого
+набора функций, необходимых для удобной разработки.
+Весь функционал добавляется через плагины.
+```
+
+---
+
 <p align="center">
     <a href="#">
         <img src="https://img.shields.io/github/last-commit/CherryServer/CherryServer?display_timestamp=committer&style=flat-square&color=000000"></a>
