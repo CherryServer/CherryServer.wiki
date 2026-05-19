@@ -18,7 +18,7 @@ build.gradle.kts должен содержать в себе:
 ```
 ---
 
-<h3 align="center">--==[ build.gradle.kts example ]==--</h3>
+<h3 align="center">build.gradle.kts example</h3>
 
 ```kotlin
 plugins {
@@ -58,7 +58,7 @@ tasks {
 
 ---
 
-<h3 align="center">--==[ Main class example ]==--</h3>
+<h3 align="center">Main class example</h3>
 
 ```java
 package delta.cion.cherry.test_plugin;
@@ -85,7 +85,7 @@ public class Main extends Plugin {
 
 ---
 
-<h3 align="center">--==[ plugin.properties example ]==--</h3>
+<h3 align="center">plugin.properties example</h3>
 
 ```properties
 # Just a main class
