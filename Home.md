@@ -1,5 +1,5 @@
 <p  align="center" >
-	<img src="https://github.com/CherryServer/CherryServer/blob/master/.github/Cool_Monkey.png">
+	<img src="https://github.com/DestroyTokyo/Tokyo/blob/master/.github/Cool_Monkey.png">
 </p>
 
 <!--  width="160" height="120" -->
@@ -28,7 +28,7 @@ Emerald - https://github.com/Project-Violette/Emerald
 ---
 
 ```txt
-Проект разделен на CherryAPI, CherryServer и CherryPlugin модули.
+Проект разделен на TokyoAPI, Tokyo и TokyoTest модули.
 CherryPlugin - Базовый плагин, для простой и быстрой проверки работоспособности сервера.
 CherryAPI - Апи проекта, на подобии BukkitAPI, 
     совмещающий в себе Minestom классы и свои методы, созданные для удобства
@@ -43,7 +43,7 @@ CherryServer - Сам игровой сервер.
 
 <p align="center">
     <a href="#">
-        <img src="https://img.shields.io/github/last-commit/CherryServer/CherryServer?display_timestamp=committer&style=flat-square&color=000000"></a>
+        <img src="https://img.shields.io/github/last-commit/DestroyTokyo/Tokyo?display_timestamp=committer&style=flat-square&color=000000"></a>
     <a href="#">
-        <img src="https://img.shields.io/github/created-at/CherryServer/CherryServer?style=flat-square&color=000000"></a>
+        <img src="https://img.shields.io/github/created-at/DestroyTokyo/Tokyo?style=flat-square&color=000000"></a>
 </p>
